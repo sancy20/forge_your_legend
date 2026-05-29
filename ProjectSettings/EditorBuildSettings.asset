@@ -1,0 +1,16 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/ForgeYourLegend.unity
+    guid: 8743deb6754a07b4da357284b4d23b6b
+  m_configObjects:
+    UnityEditor.XR.ARCore.ARCoreSettings: {fileID: 11400000, guid: d885caff1ec2330449425fa9d10785d6, type: 2}
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
+    com.unity.xr.arfoundation.simulation_settings: {fileID: 11400000, guid: 2680858cef9d6b341b2c21ec44ad5511, type: 2}
+    com.unity.xr.management.loader_settings: {fileID: 11400000, guid: 8650aeb1ec0ec6d4aa136de0a0534790, type: 2}
+  m_UseUCBPForAssetBundles: 0
